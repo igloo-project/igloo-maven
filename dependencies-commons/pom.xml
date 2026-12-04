@@ -193,6 +193,12 @@
         <artifactId>jspecify</artifactId>
         <version>${igloo.jspecify.version}</version>
       </dependency>
+      <dependency>
+        <groupId>org.ow2.asm</groupId>
+        <artifactId>asm</artifactId>
+        <version>${igloo.asm.version}</version>
+      </dependency>
+
     </dependencies>
   </dependencyManagement>
   <build>
