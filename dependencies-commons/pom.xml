@@ -198,7 +198,6 @@
         <artifactId>asm</artifactId>
         <version>${igloo.asm.version}</version>
       </dependency>
-
     </dependencies>
   </dependencyManagement>
   <build>
