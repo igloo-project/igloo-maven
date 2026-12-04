@@ -46,7 +46,7 @@
     <igloo.jackson-annotation.version>2.22</igloo.jackson-annotation.version>
     <igloo.picocli.version>4.7.7</igloo.picocli.version>
     <igloo.resilience4j.version>2.4.0</igloo.resilience4j.version>
-    <igloo.hibernate.version>7.4.15.Final</igloo.hibernate.version>
+    <igloo.hibernate.version>7.4.17.Final</igloo.hibernate.version>
     <igloo.hibernate-validator.version>9.1.4.Final</igloo.hibernate-validator.version>
     <!-- Must match the Bean Validation version targeted by hibernate-validator (9.x -> 3.1) -->
     <igloo.jakarta-validation-api.version>3.1.1</igloo.jakarta-validation-api.version>
