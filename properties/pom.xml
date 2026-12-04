@@ -10,14 +10,16 @@
   <artifactId>properties</artifactId>
   <packaging>pom</packaging>
   <name>Maven - Dependencies' versions as properties</name>
-  <description>This module is intended to expose maven properties used as dependency versions.</description>
+  <description>This module is intended to expose maven properties used as dependency versions.
+    It is an ancestor of both dependencies-* BOMs and plugins-enforcer (hence plugins-all), so these properties
+    are inherited by igloo-parent and by every project using plugins-all as parent.</description>
   <properties>
     <igloo.bindgen.version>7.0.0</igloo.bindgen.version>
     <igloo.bindgen-java.version>4.0.0</igloo.bindgen-java.version>
     <igloo.bindgen-bindings-java.version>4.0.0</igloo.bindgen-bindings-java.version>
     <igloo.jakarta.annotation-api.version>3.0.0</igloo.jakarta.annotation-api.version>
     <!--https://github.com/google/guava/releases/ -->
-    <igloo.guava.version>33.7.2-jre</igloo.guava.version>
+    <igloo.guava.version>33.8.0-jre</igloo.guava.version>
     <igloo.jdk-serializable-functional.version>1.9.0</igloo.jdk-serializable-functional.version>
     <igloo.commons-io.version>2.22.0</igloo.commons-io.version>
     <igloo.commons-lang.version>2.6</igloo.commons-lang.version>
@@ -32,7 +34,7 @@
     <igloo.commons-validator.version>1.11.0</igloo.commons-validator.version>
     <igloo.commons-collections4.version>4.6.0</igloo.commons-collections4.version>
     <igloo.commons-beanutils.version>1.11.0</igloo.commons-beanutils.version>
-    <igloo.commons-codec.version>1.22.1</igloo.commons-codec.version>
+    <igloo.commons-codec.version>1.23.0</igloo.commons-codec.version>
     <igloo.javatuples.version>1.2</igloo.javatuples.version>
     <!--suivre version jakarta.mail de spring-->
     <igloo.angus-mail.version>2.0.5</igloo.angus-mail.version>
@@ -40,11 +42,11 @@
     <igloo.jakarta.mail-api.version>2.1.5</igloo.jakarta.mail-api.version>
     <igloo.jakarta-activation.version>2.1.3</igloo.jakarta-activation.version>
     <igloo.jakarta-xml-bind-api.version>4.0.5</igloo.jakarta-xml-bind-api.version>
-    <igloo.jackson.version>3.2.3</igloo.jackson.version>
+    <igloo.jackson.version>3.2.4</igloo.jackson.version>
     <igloo.jackson-annotation.version>2.22</igloo.jackson-annotation.version>
     <igloo.picocli.version>4.7.7</igloo.picocli.version>
     <igloo.resilience4j.version>2.4.0</igloo.resilience4j.version>
-    <igloo.hibernate.version>7.4.12.Final</igloo.hibernate.version>
+    <igloo.hibernate.version>7.4.15.Final</igloo.hibernate.version>
     <igloo.hibernate-validator.version>9.1.4.Final</igloo.hibernate-validator.version>
     <!-- Must match the Bean Validation version targeted by hibernate-validator (9.x -> 3.1) -->
     <igloo.jakarta-validation-api.version>3.1.1</igloo.jakarta-validation-api.version>
@@ -71,15 +73,15 @@
     <!-- https://github.com/querydsl/querydsl/issues?utf8=%E2%9C%93&q=milestone%3A4.2.1 -->
     <igloo.querydsl.version>7.7</igloo.querydsl.version>
     <!-- https://jdbc.postgresql.org/changelogs/ -->
-    <igloo.postgresql.version>42.7.14</igloo.postgresql.version>
+    <igloo.postgresql.version>42.7.15</igloo.postgresql.version>
     <!-- https://github.com/spring-projects/spring-framework/releases -->
-    <igloo.spring.version>7.0.9</igloo.spring.version>
+    <igloo.spring.version>7.0.11</igloo.spring.version>
     <!-- https://github.com/spring-projects/spring-boot/releases -->
-    <igloo.spring-boot.version>4.1.1</igloo.spring-boot.version>
+    <igloo.spring-boot.version>4.1.3</igloo.spring-boot.version>
     <!-- https://github.com/spring-projects/spring-security/releases -->
-    <igloo.spring-security.version>7.1.1</igloo.spring-security.version>
+    <igloo.spring-security.version>7.1.3</igloo.spring-security.version>
     <igloo.servlet-api.version>6.1.0</igloo.servlet-api.version>
-    <igloo.wicket.version>10.11.0</igloo.wicket.version>
+    <igloo.wicket.version>10.12.0</igloo.wicket.version>
     <igloo.commons-fileupload.version>2.0.0-M5</igloo.commons-fileupload.version>
     <igloo.wiquery.version>10.1.0</igloo.wiquery.version>
     <igloo.wicketstuff-select2.version>10.11.0</igloo.wicketstuff-select2.version>
@@ -131,7 +133,7 @@
     <igloo.imageinfo.version>1.9</igloo.imageinfo.version>
     <!-- If updated, please ensure that HibernateProxyAwareIntrospector still overrides StandardIntrospector correctly (beware of final methods).  -->
     <igloo.object-diff.version>0.95</igloo.object-diff.version>
-    <igloo.micrometer.version>1.17.1</igloo.micrometer.version>
+    <igloo.micrometer.version>1.17.3</igloo.micrometer.version>
     <igloo.httpclient5.version>5.6.4</igloo.httpclient5.version>
     <igloo.springdoc-openapi-starter-webmvc-ui.version>3.1.1</igloo.springdoc-openapi-starter-webmvc-ui.version>
     <igloo.jsonwebtoken.version>0.13.0</igloo.jsonwebtoken.version>
@@ -139,8 +141,8 @@
     <igloo.throwing-function.version>1.6.1</igloo.throwing-function.version>
     <igloo.snakeyaml.version>2.7</igloo.snakeyaml.version>
     <igloo.logbook.version>4.2.0</igloo.logbook.version>
-    <igloo.aspectjweaver.version>1.9.25.1</igloo.aspectjweaver.version>
-    <igloo.asm.version>9.9.1</igloo.asm.version>
+    <igloo.aspectjweaver.version>1.9.26</igloo.aspectjweaver.version>
+    <igloo.asm.version>9.11.1</igloo.asm.version>
     <igloo.classgraph.version>4.8.199</igloo.classgraph.version>
     <igloo.jspecify.version>1.0.1</igloo.jspecify.version>
     <igloo.bcprov-jdk18.version>1.84</igloo.bcprov-jdk18.version>
