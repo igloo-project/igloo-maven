@@ -14,11 +14,6 @@
   <dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>jakarta.servlet</groupId>
-        <artifactId>jakarta.servlet-api</artifactId>
-        <version>${igloo.servlet-api.version}</version>
-      </dependency>
-      <dependency>
         <groupId>org.apache.wicket</groupId>
         <artifactId>wicket</artifactId>
         <version>${igloo.wicket.version}</version>
