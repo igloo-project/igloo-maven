@@ -112,6 +112,7 @@
     <igloo.logunit.version>2.0.0</igloo.logunit.version>
     <igloo.awaitility.version>4.3.0</igloo.awaitility.version>
     <igloo.pdfcompare.version>1.2.11</igloo.pdfcompare.version>
+    <igloo.jsonassert.version>1.5.3</igloo.jsonassert.version>
     <igloo.findbugs-annotations.version>3.0.1u2</igloo.findbugs-annotations.version>
     <igloo.findbugs-jsr305.version>3.0.2</igloo.findbugs-jsr305.version>
     <igloo.errorprone.version>2.50.0</igloo.errorprone.version>
